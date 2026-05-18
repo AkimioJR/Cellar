@@ -1,0 +1,20 @@
+# Xcode user data
+xcuserdata/
+*.xcuserstate
+
+# Build products
+DerivedData/
+build/
+
+# SwiftPM
+.swiftpm/
+
+# Secrets / signing
+*.mobileprovision
+*.p12
+*.cer
+*.key
+*.pem
+
+# Environment
+.env
