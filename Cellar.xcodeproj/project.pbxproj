@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FBB4CF202FBDBE860063A3F7 /* BrewKit in Frameworks */ = {isa = PBXBuildFile; productRef = FBB4CF1F2FBDBE860063A3F7 /* BrewKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		FBADC31B2FBB5207005EE0DD /* Cellar.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Cellar.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FBB4CF202FBDBE860063A3F7 /* BrewKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +70,7 @@
 			);
 			name = Cellar;
 			packageProductDependencies = (
+				FBB4CF1F2FBDBE860063A3F7 /* BrewKit */,
 			);
 			productName = Cellar;
 			productReference = FBADC31B2FBB5207005EE0DD /* Cellar.app */;
@@ -94,6 +100,9 @@
 			);
 			mainGroup = FBADC3122FBB5207005EE0DD;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				FBB4CF1E2FBDBE860063A3F7 /* XCLocalSwiftPackageReference "BrewKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = FBADC31C2FBB5207005EE0DD /* Products */;
 			projectDirPath = "";
@@ -333,6 +342,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		FBB4CF1E2FBDBE860063A3F7 /* XCLocalSwiftPackageReference "BrewKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = BrewKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		FBB4CF1F2FBDBE860063A3F7 /* BrewKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = BrewKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = FBADC3132FBB5207005EE0DD /* Project object */;
 }
