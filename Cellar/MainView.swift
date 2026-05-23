@@ -32,15 +32,9 @@ struct MainView: View {
                 case .search:
                     SearchPackagesView(model: model)
                 case .installed:
-                    FeaturePlaceholderView(
-                        title: L10n.installedTitle,
-                        description: L10n.installedPlaceholder
-                    )
+                    InstalledPackagesView(model: model)
                 case .upgrades:
-                    FeaturePlaceholderView(
-                        title: L10n.upgradesTitle,
-                        description: L10n.upgradesPlaceholder
-                    )
+                    UpgradesView(model: model)
                 }
             }
             .frame(maxWidth: .infinity, maxHeight: .infinity)
@@ -84,23 +78,6 @@ private enum SidebarSection: String, CaseIterable, Identifiable {
             "shippingbox.fill"
         case .upgrades:
             "arrow.trianglehead.clockwise"
-        }
-    }
-}
-
-private struct FeaturePlaceholderView: View {
-    let title: LocalizedStringResource
-    let description: LocalizedStringResource
-
-    var body: some View {
-        ContentUnavailableView {
-            Label(title, systemImage: "hammer")
-        } description: {
-            Text(description)
-        } actions: {
-            Text(L10n.comingSoon)
-                .font(.caption)
-                .foregroundStyle(.secondary)
         }
     }
 }
