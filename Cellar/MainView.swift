@@ -9,6 +9,7 @@ import SwiftUI
 
 @MainActor
 struct MainView: View {
+    @StateObject private var model = BrewAppModel()
     @State private var selection: SidebarSection? = .search
 
     var body: some View {
@@ -29,10 +30,7 @@ struct MainView: View {
             Group {
                 switch selection ?? .search {
                 case .search:
-                    FeaturePlaceholderView(
-                        title: L10n.searchTitle,
-                        description: L10n.searchPlaceholder
-                    )
+                    SearchPackagesView(model: model)
                 case .installed:
                     FeaturePlaceholderView(
                         title: L10n.installedTitle,
@@ -50,6 +48,13 @@ struct MainView: View {
         }
         .navigationSplitViewStyle(.balanced)
         .frame(minWidth: 980, minHeight: 640)
+        .alert(item: $model.activeAlert) { alert in
+            Alert(
+                title: Text(alert.title),
+                message: Text(alert.message),
+                dismissButton: .default(Text(L10n.dismissAction))
+            )
+        }
     }
 }
 
